@@ -29,12 +29,12 @@ SECRET_KEY = "your-secret-key"
 DEBUG = True
 
 ALLOWED_HOSTS = [
-    "nivas.pythonanywhere.com",
+    "Gramasetu.pythonanywhere.com",
     "localhost",
     "127.0.0.1",
     "gramasetu-django-production.up.railway.app",
 ]
-CSRF_TRUSTED_ORIGINS = ['https://nivas.pythonanywhere.com', 'https://www.nivas.pythonanywhere.com']
+CSRF_TRUSTED_ORIGINS = ['https://Gramasetu.pythonanywhere.com', 'https://www.Gramasetu.pythonanywhere.com']
 
 INTERNAL_IPS = ['127.0.0.1', 'localhost:8000']
 # APPLICATIONS
