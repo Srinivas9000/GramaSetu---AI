@@ -24,17 +24,19 @@ load_dotenv(dotenv_path=BASE_DIR / ".env")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
 # SECURITY
-SECRET_KEY = "your-secret-key"
-
-DEBUG = True
+# SECURITY
+SECRET_KEY = os.getenv("SECRET_KEY")
+DEBUG = False
 
 ALLOWED_HOSTS = [
-    "Gramasetu.pythonanywhere.com",
+    "gramasetu.pythonanywhere.com",
     "localhost",
     "127.0.0.1",
-    "gramasetu-django-production.up.railway.app",
 ]
-CSRF_TRUSTED_ORIGINS = ['https://Gramasetu.pythonanywhere.com', 'https://www.Gramasetu.pythonanywhere.com']
+
+CSRF_TRUSTED_ORIGINS = [
+    "https://gramasetu.pythonanywhere.com",
+]
 
 INTERNAL_IPS = ['127.0.0.1', 'localhost:8000']
 # APPLICATIONS
